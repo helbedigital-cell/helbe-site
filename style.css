@@ -1,0 +1,563 @@
+/* Paleta de Cores exata fornecida */
+:root {
+    --bg-black: #0B0B0D;
+    --dark-crimson: #661318;
+    --crimson-accent: #8B1E24;
+    --surface-dark: #27272A;
+    --text-muted: #A1A1AA;
+    --text-silver: #D4D4D8;
+    --text-offwhite: #F2F0ED;
+}
+
+/* Reset e Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-black);
+    color: var(--text-offwhite);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Cinzel', serif;
+    letter-spacing: 1.5px;
+}
+
+/* Fonte gótica estilo "Arkham" da marca */
+.logo {
+    font-family: 'Uncial Antiqua', cursive;
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--text-offwhite);
+    text-decoration: none;
+    letter-spacing: 1.5px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.brand-inline {
+    font-family: 'Uncial Antiqua', cursive;
+    color: var(--crimson-accent);
+    font-size: 1.15em;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.brand-inline-sm {
+    font-family: 'Uncial Antiqua', cursive;
+    color: var(--text-offwhite);
+    font-size: 1.12em;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+/* Tamanhos e cores da Cruz Gótica SVG personalizada */
+.cross-logo {
+    width: 17px;
+    height: 22px;
+    color: var(--crimson-accent);
+    flex-shrink: 0;
+}
+
+.cross-divider {
+    width: 24px;
+    height: 32px;
+    color: var(--crimson-accent);
+    margin: 0 1rem;
+    flex-shrink: 0;
+}
+
+.cross-card {
+    width: 38px;
+    height: 50px;
+    color: var(--crimson-accent);
+    margin-bottom: 1rem;
+}
+
+.container {
+    width: 90%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(11, 11, 13, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--surface-dark);
+    z-index: 1000;
+    padding: 0.85rem 0;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: var(--text-silver);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--crimson-accent);
+}
+
+.btn-nav {
+    border: 1px solid var(--crimson-accent);
+    padding: 0.5rem 1.2rem;
+    border-radius: 4px;
+    color: var(--text-offwhite) !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn-nav:hover {
+    background-color: var(--crimson-accent);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--text-offwhite);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 80px;
+    background: radial-gradient(circle at top right, rgba(102, 19, 24, 0.35), transparent 55%),
+                radial-gradient(circle at bottom left, rgba(139, 30, 36, 0.2), transparent 50%),
+                var(--bg-black);
+}
+
+.hero-content {
+    max-width: 750px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.4rem 1.1rem;
+    border: 1px solid var(--dark-crimson);
+    background-color: rgba(102, 19, 24, 0.2);
+    color: var(--text-silver);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 1.5rem;
+    border-radius: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    color: var(--text-offwhite);
+}
+
+.hero p {
+    font-size: clamp(1rem, 2vw, 1.15rem);
+    color: var(--text-muted);
+    margin-bottom: 2.5rem;
+    max-width: 620px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Botões */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.9rem 1.8rem;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--crimson-accent);
+    color: var(--text-offwhite);
+    border: 1px solid var(--crimson-accent);
+    box-shadow: 0 4px 20px rgba(139, 30, 36, 0.4);
+}
+
+.btn-primary:hover {
+    background-color: var(--dark-crimson);
+    border-color: var(--dark-crimson);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--text-offwhite);
+    border: 1px solid var(--surface-dark);
+}
+
+.btn-secondary:hover {
+    border-color: var(--text-silver);
+    background-color: rgba(39, 39, 42, 0.5);
+    transform: translateY(-2px);
+}
+
+/* Divisor Gótico */
+.gothic-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem auto;
+    width: 80%;
+    max-width: 600px;
+}
+
+.gothic-divider::before,
+.gothic-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--dark-crimson), transparent);
+}
+
+/* Seções Gerais */
+.section {
+    padding: 5rem 0;
+}
+
+.bg-alt {
+    background-color: rgba(39, 39, 42, 0.25);
+    border-top: 1px solid var(--surface-dark);
+    border-bottom: 1px solid var(--surface-dark);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 3.5rem;
+}
+
+.section-title {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: 0.8rem;
+}
+
+.section-title span:not(.brand-inline) {
+    color: var(--crimson-accent);
+}
+
+.section-subtitle {
+    color: var(--text-muted);
+}
+
+/* Sobre */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.about-text p {
+    color: var(--text-silver);
+    margin-bottom: 1.2rem;
+}
+
+.about-card {
+    background-color: var(--surface-dark);
+    padding: 0.6rem;
+    border-radius: 6px;
+}
+
+.card-border {
+    border: 1px solid var(--dark-crimson);
+    padding: 2.5rem 2rem;
+    text-align: center;
+    background-color: var(--bg-black);
+    border-radius: 4px;
+}
+
+.card-border h3 {
+    margin-bottom: 0.8rem;
+    font-size: 1.3rem;
+}
+
+.card-border p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* Serviços */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.service-card {
+    background-color: var(--bg-black);
+    border: 1px solid var(--surface-dark);
+    padding: 2.5rem 2rem;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.service-card:hover {
+    border-color: var(--crimson-accent);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(102, 19, 24, 0.25);
+}
+
+.service-icon {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(102, 19, 24, 0.25);
+    border: 1px solid var(--dark-crimson);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    margin-bottom: 1.5rem;
+    color: var(--crimson-accent);
+    font-size: 1.3rem;
+}
+
+.service-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: var(--text-offwhite);
+}
+
+.service-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* Diferenciais (3 Cards) */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.feature-item {
+    display: flex;
+    gap: 1.1rem;
+    align-items: flex-start;
+    padding: 1.6rem;
+    background-color: rgba(39, 39, 42, 0.3);
+    border: 1px solid var(--surface-dark);
+    border-left: 3px solid var(--crimson-accent);
+    border-radius: 0 6px 6px 0;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.feature-item:hover {
+    border-color: var(--dark-crimson);
+    border-left-color: var(--crimson-accent);
+    transform: translateY(-3px);
+}
+
+.feature-item i {
+    font-size: 1.5rem;
+    color: var(--crimson-accent);
+    margin-top: 0.2rem;
+}
+
+.feature-item h4 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.08rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-offwhite);
+    letter-spacing: 0.5px;
+}
+
+.feature-item p {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+}
+
+/* CTA Final */
+.cta-section {
+    padding: 4rem 0 6rem;
+}
+
+.cta-box {
+    background: linear-gradient(145deg, var(--surface-dark), var(--bg-black));
+    border: 1px solid var(--dark-crimson);
+    padding: 4rem 2rem;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.cta-box h2 {
+    font-size: clamp(1.6rem, 3.5vw, 2.3rem);
+    margin-bottom: 1rem;
+}
+
+.cta-box p {
+    color: var(--text-silver);
+    margin-bottom: 2rem;
+    max-width: 550px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Rodapé */
+footer {
+    border-top: 1px solid var(--surface-dark);
+    padding: 3rem 0 1.5rem;
+    background-color: var(--bg-black);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.footer-brand p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-top: 0.4rem;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 1rem;
+}
+
+.footer-socials a {
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--surface-dark);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-offwhite);
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+    background-color: var(--crimson-accent);
+    border-color: var(--crimson-accent);
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(39, 39, 42, 0.5);
+    padding-top: 1.5rem;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+/* Botão Flutuante WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 56px;
+    height: 56px;
+    background-color: var(--crimson-accent);
+    color: var(--text-offwhite);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+    border: 1px solid var(--text-silver);
+    z-index: 999;
+    text-decoration: none;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    background-color: var(--dark-crimson);
+}
+
+/* Responsividade (Tablets e Celulares) */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--bg-black);
+        border-bottom: 1px solid var(--dark-crimson);
+        flex-direction: column;
+        padding: 2rem 0;
+        gap: 1.5rem;
+        display: none;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .btn {
+        justify-content: center;
+        width: 100%;
+    }
+}

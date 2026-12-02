@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helbe | Criação de Sites & Design Digital</title>
+    <!-- Fontes Google: Uncial Antiqua (estilo Arkham), Cinzel (Títulos) e Plus Jakarta Sans (Texto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Plus+Jakarta+Sans:wght@300;400;600&family=Uncial+Antiqua&display=swap" rel="stylesheet">
+    <!-- Ícones FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Definição do Ícone SVG da Cruz Gótica (usado nos pontos específicos) -->
+    <svg width="0" height="0" style="position:absolute">
+        <defs>
+            <symbol id="gothic-cross" viewBox="0 0 100 130">
+                <!-- Contorno externo pontiagudo -->
+                <path d="M50 3 L61 21 L76 24 L67 36 L67 43 L74 43 L86 30 L91 45 L100 54 L91 63 L86 78 L74 65 L67 65 L67 99 L78 111 L61 115 L50 128 L39 115 L22 111 L33 99 L33 65 L26 65 L14 78 L9 63 L0 54 L9 45 L14 30 L26 43 L33 43 L33 36 L24 24 L39 21 Z" fill="currentColor"/>
+                <!-- Linha interna vazada (duplo contorno) -->
+                <path d="M50 10 L58 24 L69 27 L61 36 L61 48 L76 48 L84 39 L87 48 L94 54 L87 60 L84 69 L76 60 L61 60 L61 101 L70 109 L58 112 L50 121 L42 112 L30 109 L39 101 L39 60 L24 60 L16 69 L13 60 L6 54 L13 48 L16 39 L24 48 L39 48 L39 36 L31 27 L42 24 Z" fill="none" stroke="#0B0B0D" stroke-width="2.6"/>
+            </symbol>
+        </defs>
+    </svg>
+
+    <!-- Cabeçalho / Navegação -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                Helbe
+                <!-- Ponto 1: Cruz sutil ao lado da marca -->
+                <svg class="cross-logo" aria-hidden="true"><use href="#gothic-cross"/></svg>
+            </a>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#diferenciais">Por que ter um site?</a>
+                <a href="#contato" class="btn-nav">Solicitar Orçamento</a>
+            </nav>
+
+            <!-- Botão Menu Mobile -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <section class="hero">
+        <div class="container hero-content">
+            <span class="badge">SITES PARA COMÉRCIOS LOCAIS</span>
+            <h1>A presença digital que o seu negócio merece, com identidade única.</h1>
+            <p>Criamos sites profissionais, rápidos e responsivos para comércios, empresas e marcas que desejam se destacar e atrair mais clientes todos os dias.</p>
+            
+            <div class="hero-buttons">
+                <a href="https://wa.me/5543999357732?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Helbe%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" class="btn btn-primary">
+                    <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp
+                </a>
+                <a href="https://www.instagram.com/helbe._/" target="_blank" class="btn btn-secondary">
+                    <i class="fa-brands fa-instagram"></i> Ver Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ponto 2: Divisor Ornamental Principal -->
+    <div class="gothic-divider">
+        <svg class="cross-divider" aria-hidden="true"><use href="#gothic-cross"/></svg>
+    </div>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="section">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2 class="section-title">Sobre a <span class="brand-inline">Helbe</span></h2>
+                <p>No mercado atual, um comércio sem presença digital perde oportunidades todos os dias. A <strong class="brand-inline-sm">Helbe</strong> nasceu com o propósito de transformar a imagem da sua empresa na internet através de páginas modernas, elegantes e estratégicas.</p>
+                <p>Unimos design marcante à tecnologia de ponta para entregar sites que funcionam perfeitamente em qualquer tela — do celular ao computador.</p>
+            </div>
+            <div class="about-card">
+                <div class="card-border">
+                    <!-- Ponto 3: Cruz em destaque no card Sobre -->
+                    <svg class="cross-card" aria-hidden="true"><use href="#gothic-cross"/></svg>
+                    <h3>Design Exclusivo</h3>
+                    <p>Nada de páginas genéricas. Desenvolvemos o visual alinhado à personalidade da sua marca.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Serviços -->
+    <section id="servicos" class="section bg-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossos <span>Serviços</span></h2>
+                <p class="section-subtitle">Soluções completas para posicionar o seu negócio na internet</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-store"></i></div>
+                    <h3>Sites para Comércios Locais</h3>
+                    <p>Páginas completas com localização, horários de funcionamento, catálogo de produtos e botão direto para pedidos.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Landing Pages de Alta Conversão</h3>
+                    <p>Páginas focadas em divulgar um serviço específico, promoção ou lançamento para transformar visitantes em clientes.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-link"></i></div>
+                    <h3>Link na Bio Personalizado</h3>
+                    <p>Uma página exclusiva e profissional para colocar no seu Instagram, reunindo todos os seus contatos e redes em um só lugar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Diferenciais -->
+    <section id="diferenciais" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Por que escolher a <span class="brand-inline">Helbe</span>?</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fa-solid fa-compass-drafting"></i>
+                    <div>
+                        <h4>Design Sob Medidas</h4>
+                        <p>Nada de modelos prontos. Criamos um visual exclusivo com a identidade da sua marca para passar confiança.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <div>
+                        <h4>Estética &amp; Estratégia</h4>
+                        <p>Unimos design marcante com navegação simples para encantar quem acessa pelo celular.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-crown"></i>
+                    <div>
+                        <h4>Presença que Marca</h4>
+                        <p>Um site próprio eleva o valor percebido do seu serviço e diferencia sua marca no mercado.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato / CTA Final -->
+    <section id="contato" class="cta-section">
+        <div class="container cta-box">
+            <h2>Pronto para elevar o nível do seu comércio?</h2>
+            <p>Entre em contato agora mesmo pelo WhatsApp ou acompanhe nossos projetos no Instagram.</p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/5543999357732?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20cria%C3%A7%C3%A3o%20de%20sites." target="_blank" class="btn btn-primary">
+                    <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
+                </a>
+                <a href="https://www.instagram.com/helbe._/" target="_blank" class="btn btn-secondary">
+                    <i class="fa-brands fa-instagram"></i> Seguir no Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="logo">Helbe</span>
+                <p>Criação de Sites &amp; Identidade Digital</p>
+            </div>
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/helbe._/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://wa.me/5543999357732" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Helbe. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://wa.me/5543999357732?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Helbe." target="_blank" class="whatsapp-float" aria-label="Contato WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
